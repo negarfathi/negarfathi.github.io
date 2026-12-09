@@ -749,6 +749,144 @@ var _hmt = _hmt || [];
       
 
       <div
+        id="EDFNet"
+        class="card glass rounded-box shadow-lg bg-base-100 text-base-content hover:shadow-xl hover:scale-[1.01] transition-all duration-300 border border-base-300 publication-item"
+        data-year="2026"
+        data-category="computer vision">
+
+        <div class="card-body p-6">
+
+          <!-- Title and Type Badge -->
+          <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-2">
+            <h2 class="card-title text-xl font-bold pub-title leading-tight flex-1 mb-1 md:mb-0">
+              Early-Fusion Cue Analysis for Thin-Obstacle Semantic Segmentation in UAV Navigation: A Systematic Empirical Study
+            </h2>
+
+            <div class="flex items-center gap-2 mt-1 md:mt-0">
+              
+                <div class="badge badge-lg z-50 pub-type-badge">
+                  Workshop
+                </div>
+              
+
+              
+                <span
+                  class="__dimensions_badge_embed__ z-50 relative"
+                  data-doi="10.48550/arXiv.2604.09694"
+                  data-style="small_circle"
+                  data-hide-zero-citations="true">
+                </span>
+              
+            </div>
+          </div>
+
+          <!-- Authors and Metadata -->
+          <div class="mb-4">
+            
+              <p class="text-base font-medium text-base-content/90 mb-3">
+                Negar Fathi
+              </p>
+            
+
+            <div class="flex flex-wrap items-center gap-4 text-sm text-base-content/70">
+              
+                <span class="flex items-center">
+                  <i class="fa-solid fa-building w-4 h-4 mr-1"></i>
+                  Third Workshop on Computer Vision for Geospatial Image Analysis (GeoCV), IEEE/CVF WACV (Accepted)
+                </span>
+              
+
+              
+                <span class="flex items-center">
+                  <i class="fa-solid fa-calendar-week w-4 h-4 mr-1"></i>
+                  2026
+                </span>
+              
+
+              
+                <span class="flex items-center">
+                  <i class="fa-solid fa-layer-group w-4 h-4 mr-1"></i>
+                  Computer Vision
+                </span>
+              
+            </div>
+
+            <!-- Tags -->
+            
+              <div class="flex flex-wrap gap-2 mt-3">
+                
+                  <span class="badge badge-outline badge-sm">
+                    Thin-Obstacle Segmentation
+                  </span>
+                
+                  <span class="badge badge-outline badge-sm">
+                    UAV Perception
+                  </span>
+                
+                  <span class="badge badge-outline badge-sm">
+                    Multimodal Fusion
+                  </span>
+                
+                  <span class="badge badge-outline badge-sm">
+                    RGB-D Segmentation
+                  </span>
+                
+                  <span class="badge badge-outline badge-sm">
+                    Edge-Aware Segmentation
+                  </span>
+                
+                  <span class="badge badge-outline badge-sm">
+                    Aerial Navigation
+                  </span>
+                
+              </div>
+            
+          </div>
+
+          <!-- Abstract -->
+          
+            <div class="prose max-w-none mb-4">
+              <p class="text-base-content/80 text-sm leading-relaxed">
+                Thin and ultra-thin obstacles such as wires, poles, and branches remain challenging for UAV semantic segmentation because they occupy few pixels, often exhibit weak visual contrast, and are affected by severe class imbalance. Depth and edge information can complement RGB appearance with geometric and boundary cues, but their individual and combined contributions are difficult to isolate when their use is coupled with specialized fusion architectures. We present EDFNet, a modular early-fusion framework that enables controlled evaluation of these complementary inputs under a fixed input-level fusion strategy. We study RGB, RGB-D, RGB-E, and RGB-D-E on the Drone Depth and Obstacle Segmentation (DDOS) benchmark across four segmentation architectures under pretrained and non-pretrained settings, examining their performance through quantitative, class-wise, qualitative, and efficiency analyses. Results identify depth as the most consistently beneficial auxiliary input, whereas explicit edge information produces smaller and more heterogeneous effects. Incorporating edges alongside depth yields limited additional benefit, with the effect varying across architectures and obstacle categories. Architecture choice also has a larger influence on inference throughput than the addition of depth or edge channels.
+              </p>
+            </div>
+          
+
+          <!-- Action Buttons -->
+          <div class="card-actions justify-start gap-2">
+            
+              <a
+                href="https://doi.org/10.48550/arXiv.2604.09694"
+                class="btn btn-doi btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="DOI">
+                <i class="fa-solid fa-link mr-1"></i>
+                DOI
+              </a>
+            
+
+            
+              <a
+                href="https://github.com/negarfathi/EDFNet"
+                class="btn btn-code btn-sm"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Code">
+                <i class="fa-solid fa-code mr-1"></i>
+                Code
+              </a>
+            
+
+            
+          </div>
+
+        </div>
+      </div>
+    
+      
+
+      <div
         id="FocusTNT"
         class="card glass rounded-box shadow-lg bg-base-100 text-base-content hover:shadow-xl hover:scale-[1.01] transition-all duration-300 border border-base-300 publication-item"
         data-year="2026"
@@ -869,144 +1007,6 @@ var _hmt = _hmt || [];
             
               <a
                 href="https://github.com/negarfathi/FocusTNT"
-                class="btn btn-code btn-sm"
-                target="_blank"
-                rel="noopener noreferrer"
-                title="Code">
-                <i class="fa-solid fa-code mr-1"></i>
-                Code
-              </a>
-            
-
-            
-          </div>
-
-        </div>
-      </div>
-    
-      
-
-      <div
-        id="EDFNet"
-        class="card glass rounded-box shadow-lg bg-base-100 text-base-content hover:shadow-xl hover:scale-[1.01] transition-all duration-300 border border-base-300 publication-item"
-        data-year="2026"
-        data-category="computer vision">
-
-        <div class="card-body p-6">
-
-          <!-- Title and Type Badge -->
-          <div class="flex flex-col md:flex-row md:items-start md:justify-between mb-2">
-            <h2 class="card-title text-xl font-bold pub-title leading-tight flex-1 mb-1 md:mb-0">
-              EDFNet: Early Fusion of Edge and Depth for Thin-Obstacle Segmentation in UAV Navigation
-            </h2>
-
-            <div class="flex items-center gap-2 mt-1 md:mt-0">
-              
-                <div class="badge badge-lg z-50 pub-type-badge">
-                  Preprint
-                </div>
-              
-
-              
-                <span
-                  class="__dimensions_badge_embed__ z-50 relative"
-                  data-doi="10.48550/arXiv.2604.09694"
-                  data-style="small_circle"
-                  data-hide-zero-citations="true">
-                </span>
-              
-            </div>
-          </div>
-
-          <!-- Authors and Metadata -->
-          <div class="mb-4">
-            
-              <p class="text-base font-medium text-base-content/90 mb-3">
-                Negar Fathi
-              </p>
-            
-
-            <div class="flex flex-wrap items-center gap-4 text-sm text-base-content/70">
-              
-                <span class="flex items-center">
-                  <i class="fa-solid fa-building w-4 h-4 mr-1"></i>
-                  arXiv preprint
-                </span>
-              
-
-              
-                <span class="flex items-center">
-                  <i class="fa-solid fa-calendar-week w-4 h-4 mr-1"></i>
-                  2026
-                </span>
-              
-
-              
-                <span class="flex items-center">
-                  <i class="fa-solid fa-layer-group w-4 h-4 mr-1"></i>
-                  Computer Vision
-                </span>
-              
-            </div>
-
-            <!-- Tags -->
-            
-              <div class="flex flex-wrap gap-2 mt-3">
-                
-                  <span class="badge badge-outline badge-sm">
-                    Thin-Obstacle Segmentation
-                  </span>
-                
-                  <span class="badge badge-outline badge-sm">
-                    UAV Perception
-                  </span>
-                
-                  <span class="badge badge-outline badge-sm">
-                    Multimodal Fusion
-                  </span>
-                
-                  <span class="badge badge-outline badge-sm">
-                    RGB-D Segmentation
-                  </span>
-                
-                  <span class="badge badge-outline badge-sm">
-                    Edge-Aware Segmentation
-                  </span>
-                
-                  <span class="badge badge-outline badge-sm">
-                    Aerial Navigation
-                  </span>
-                
-              </div>
-            
-          </div>
-
-          <!-- Abstract -->
-          
-            <div class="prose max-w-none mb-4">
-              <p class="text-base-content/80 text-sm leading-relaxed">
-                Autonomous Unmanned Aerial Vehicles (UAVs) must reliably detect thin obstacles such as wires, poles, and branches to navigate safely in real-world environments. These structures remain difficult to perceive because they occupy few pixels, often exhibit weak visual contrast, and are strongly affected by class imbalance. Existing segmentation methods primarily target coarser obstacles and do not fully exploit the complementary multimodal cues needed for thin-structure perception. We present EDFNet, a modular early-fusion segmentation framework that integrates RGB, depth, and edge information for thin-obstacle perception in cluttered aerial scenes. We evaluate EDFNet on the Drone Depth and Obstacle Segmentation (DDOS) dataset across sixteen modality-backbone configurations using U-Net and DeepLabV3 in pretrained and non-pretrained settings. The results show that early RGB-Depth-Edge fusion provides a competitive and well-balanced baseline, with the most consistent gains appearing in boundary-sensitive and recall-oriented metrics. The pretrained RGBDE U-Net achieves the best overall performance, with the highest Thin-Structure Evaluation Score (0.244), mean IoU (0.219), and boundary IoU (0.234), while maintaining competitive runtime performance (19.62 FPS) on our evaluation hardware. However, performance on the rarest ultra-thin categories remains low across all models, indicating that reliable ultra-thin segmentation is still an open challenge. Overall, these findings position early RGB-Depth-Edge fusion as a practical and modular baseline for thin-obstacle segmentation in UAV navigation. 
-              </p>
-            </div>
-          
-
-          <!-- Action Buttons -->
-          <div class="card-actions justify-start gap-2">
-            
-              <a
-                href="https://doi.org/10.48550/arXiv.2604.09694"
-                class="btn btn-doi btn-sm"
-                target="_blank"
-                rel="noopener noreferrer"
-                title="DOI">
-                <i class="fa-solid fa-link mr-1"></i>
-                DOI
-              </a>
-            
-
-            
-              <a
-                href="https://github.com/negarfathi/EDFNet"
                 class="btn btn-code btn-sm"
                 target="_blank"
                 rel="noopener noreferrer"
